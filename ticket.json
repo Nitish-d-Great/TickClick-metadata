@@ -1,0 +1,23 @@
+{
+  "name": "TickClick Event Ticket",
+  "symbol": "TICK",
+  "description": "TickClick cNFT Ticket — AI-powered ticket booking on Solana. Minted via Metaplex Bubblegum on Solana devnet. Built for the Solana Graveyard Hackathon × KYD Labs.",
+  "image": "https://raw.githubusercontent.com/Nitish-d-Great/tickclick-metadata/main/ticket-image.svg",
+  "external_url": "https://github.com/Nitish-d-Great/TickClick",
+  "attributes": [
+    { "trait_type": "Platform", "value": "TickClick" },
+    { "trait_type": "Network", "value": "Solana Devnet" },
+    { "trait_type": "Mint Method", "value": "Metaplex Bubblegum cNFT" },
+    { "trait_type": "Hackathon", "value": "Solana Graveyard 2026" },
+    { "trait_type": "Track", "value": "KYD Labs Ticketing" }
+  ],
+  "properties": {
+    "category": "ticket",
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/Nitish-d-Great/tickclick-metadata/main/ticket-image.svg",
+        "type": "image/svg+xml"
+      }
+    ]
+  }
+}
